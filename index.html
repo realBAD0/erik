@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EPIK WRAPS | Premium Vehicle Wrapping & PPF Cape Town</title>
+<meta name="claude:search" content="Website for EPIK WRAPS, a vehicle wrapping business in Cape Town. Sections cover vinyl and PPF wraps, a moving photo gallery, reviews and contact with WhatsApp booking. Black, white and gold design.">
+<meta name="description" content="EPIK WRAPS in Cape Town offers premium vehicle vinyl wraps, colour changes, partial wraps and paint protection film (PPF). Contact us to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--soft:#f6f4ef;--gold:#b8923a;--gold2:#d6b86a;--mute:#5d5d5d;--line:#e6e2d8;--ease:cubic-bezier(.22,.61,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:76px;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;font:400 16px/1.7 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);opacity:0;animation:pg .9s var(--ease) .05s forwards;-webkit-text-size-adjust:100%}
+@keyframes pg{to{opacity:1}}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4.5vw,2.6rem);font-weight:600}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:clamp(72px,11vw,140px) 0}
+.alt{background:var(--soft)}
+.head{max-width:620px;margin-bottom:clamp(36px,6vw,64px)}
+.head p{color:var(--mute);margin-top:14px}
+.rule{width:56px;height:2px;background:var(--gold);margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:2px;font:600 .95rem Sora,sans-serif;text-decoration:none;border:1.5px solid var(--gold);background:var(--gold);color:#000;cursor:pointer;transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .3s}
+.btn:hover,.btn:active{transform:translateY(-4px);box-shadow:0 14px 28px -12px rgba(184,146,58,.7);background:var(--gold2)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.ghost:hover{background:rgba(184,146,58,.12)}
+.lift{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.lift:hover,.lift:active{transform:translateY(-8px);box-shadow:0 24px 40px -22px rgba(0,0,0,.35)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bar img{height:48px;width:auto}
+nav{display:flex;align-items:center;gap:30px}
+nav a{text-decoration:none;font-size:.92rem;font-weight:500;position:relative}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease)}
+nav a:not(.btn):hover::after{width:100%}
+nav .btn{padding:10px 20px;font-size:.85rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:0}
+.burger span{display:block;width:24px;height:2px;background:#000;margin:5px auto;transition:.4s var(--ease)}
+.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{position:relative;min-height:100svh;padding:0;display:flex;align-items:flex-end;color:#fff;background:#000;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1)}
+.slide.on{opacity:1}.slide.on img{animation:zoom 9s linear forwards}
+@keyframes zoom{to{transform:scale(1.13)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.2) 40%,rgba(0,0,0,.8))}
+.hero .wrap{position:relative;z-index:2;padding:0 0 clamp(70px,12vh,130px)}
+.hero h1{font-size:clamp(2.3rem,7vw,5rem);font-weight:700;max-width:12ch}
+.hero p{max-width:460px;margin:20px 0 34px;color:#e9e9e9;font-size:1.05rem}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff}
+.hl{opacity:0;transform:translateY(30px);animation:up 1.2s var(--ease) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.photo{overflow:hidden;border-radius:2px;aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.photo:hover img{transform:scale(1.04)}
+.ph{border:1.5px dashed var(--gold);color:#7a6224;padding:2px 6px;border-radius:2px;background:rgba(184,146,58,.08)}
+.about p+p{margin-top:16px}
+.about .facts{margin-top:28px;display:grid;gap:8px;color:var(--mute);font-size:.95rem}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.card .pic{aspect-ratio:4/3;background:var(--soft);display:grid;place-items:center;overflow:hidden;text-align:center;padding:20px}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.card:hover .pic img{transform:scale(1.05)}
+.card .body{padding:26px 26px 30px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card ul{list-style:none;margin:6px 0 0;padding:0}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.95rem}
+.card li b{font-weight:600;white-space:nowrap}
+.card .btn{margin-top:auto;padding:12px 20px;font-size:.85rem}
+/* gallery */
+.dark{background:#000;color:#fff;overflow:hidden}
+.dark .head p{color:#bdbdbd}
+.track{display:flex;gap:16px;width:max-content;animation:slide 70s linear infinite}
+.dark:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.track button{border:0;padding:0;background:#111;cursor:pointer;height:clamp(260px,38vw,400px);overflow:hidden;flex:none;transition:transform .5s var(--ease)}
+.track button:hover{transform:translateY(-6px)}
+.track img{height:100%;width:auto}
+.hint{margin-top:22px;color:#9a9a9a;font-size:.85rem}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-height:86vh;max-width:92vw;object-fit:contain;transition:opacity .4s}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.2rem;width:56px;height:56px;cursor:pointer;opacity:.8}
+.lb button:hover{opacity:1;color:var(--gold2)}
+.lb .x{top:calc(10px + env(safe-area-inset-top,0px));right:10px}.lb .pv{left:6px;top:50%}.lb .nx{right:6px;top:50%}
+/* why / reviews */
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.cols>div{padding:28px 24px;border-top:2px solid var(--gold);background:#fff}
+.cols p{color:var(--mute);margin-top:10px;font-size:.95rem}
+.rev{padding:30px;background:#fff;border:1px solid var(--line)}
+.rev .stars{color:var(--gold);letter-spacing:3px;margin-bottom:12px}
+.rev p{color:var(--mute);margin-bottom:16px}
+/* contact */
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,80px)}
+.cinfo{display:grid;gap:18px;align-content:start}
+.cinfo .row{display:grid;gap:2px}.cinfo small{color:var(--mute)}
+.cinfo .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+form{display:grid;gap:14px}
+label{font-size:.85rem;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border:1px solid #cfcabd;border-radius:2px;background:#fff;width:100%;transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,146,58,.2)}
+.map{margin-top:clamp(40px,6vw,70px);aspect-ratio:16/7;min-height:280px;border:1px solid var(--line);background:var(--soft)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{padding:34px 0 40px;border-top:1px solid var(--line);font-size:.9rem;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer .soc{display:flex;gap:22px}footer .soc a{text-decoration:none;font-weight:600;color:#000}footer .soc a:hover{color:var(--gold)}
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.45);transition:transform .45s var(--ease)}
+.wa:hover,.wa:active{transform:translateY(-5px) scale(1.04)}
+.wa svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+.grid3,.cols{grid-template-columns:1fr 1fr}.two,.cgrid{grid-template-columns:1fr}
+.burger{display:block}
+nav{position:fixed;left:0;right:0;top:calc(72px + env(safe-area-inset-top,0px));flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 20px 22px;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.45s var(--ease)}
+.open nav{transform:none;opacity:1;visibility:visible}
+nav a:not(.btn){padding:15px 0;border-bottom:1px solid var(--line);font-size:1rem}
+nav .btn{margin-top:16px}}
+@media(max-width:600px){.grid3,.cols{grid-template-columns:1fr}.map{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv,.hl{opacity:1;transform:none}.track{animation:none;overflow-x:auto}}
+
+.blk{color:#fff;background:radial-gradient(900px 420px at 90% 0,rgba(184,146,58,.2),transparent 60%),radial-gradient(700px 360px at 0 100%,rgba(138,98,168,.16),transparent 60%),#000}
+.blk .head p,.blk .cols p,.know p{color:#bdbdbd}
+.blk .btn.ghost{color:#fff}
+.blk .ph{color:#e8d49a;background:rgba(214,184,106,.1)}
+.blk .card{background:#0d0d0d;border-color:#2b2b2b}.blk .card .pic{background:#161616}.blk .card li{border-color:#2b2b2b}
+.blk .cols>div{background:#0d0d0d}
+.blk .cinfo small{color:#9a9a9a}
+.blk input,.blk select,.blk textarea{background:#111;color:#fff;border-color:#333}
+.blk .map{border-color:#2b2b2b;background:#111}
+.rule{height:3px;background:linear-gradient(90deg,var(--gold),#d8232a,#8a62a8,var(--gold));background-size:300% 100%;animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:-300% 0}}
+#pg{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--gold),#d8232a,#8a62a8)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite}
+.btn.ghost::after{display:none}
+@keyframes shine{60%,100%{transform:translateX(120%)}}
+.know{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:-20px 0 52px;max-width:880px}
+.know div{padding-left:20px;border-left:2px solid var(--gold)}.know p{margin-top:8px;font-size:.95rem}
+.band{background:#000;border-block:1px solid #2b2b2b;overflow:hidden;white-space:nowrap;padding:16px 0}
+.bt{display:inline-flex;animation:slide 45s linear infinite;color:var(--gold2);font:600 1rem Sora,sans-serif}
+.bt span{padding-right:36px}.bt .d{color:#d8232a}
+.photo.rv{clip-path:inset(0 0 100% 0);opacity:1;transform:none;transition:clip-path 1.5s var(--ease)}.photo.rv.in{clip-path:inset(0)}
+.gal{overflow:hidden}.gal:hover .track{animation-play-state:paused}
+.track button{height:clamp(200px,28vw,300px)}.track.r2{animation-direction:reverse;animation-duration:85s;margin-top:16px}
+.faq details{border-top:1px solid var(--line);padding:18px 0}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:600 1rem Sora,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:1.4rem;line-height:1;transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin-top:12px;color:var(--mute);animation:fd .5s var(--ease)}@keyframes fd{from{opacity:0;transform:translateY(-6px)}}
+#faq .two{align-items:start}#faq .head{margin:0}
+footer{background:#000;color:#bdbdbd;border-top:0}footer .soc a{color:#fff}
+@media(max-width:900px){.know{grid-template-columns:1fr}}
+
+/* EPIK WRAPS luxury black & gold finish */
+:root{--ink:#f7f4ed;--paper:#080808;--soft:#11100d;--gold:#c6a04a;--gold2:#f0d58a;--mute:#b9b2a4;--line:#302817}
+body{background:#080808;color:#f7f4ed}
+header{background:rgba(5,5,5,.94);border-bottom:1px solid rgba(198,160,74,.35)}
+nav a{color:#f7f4ed}.burger span{background:#f7f4ed}
+.bar img{filter:drop-shadow(0 0 12px rgba(198,160,74,.2))}
+section,.alt{background:#090909}.alt{background:#11100d}
+.blk,.dark{background:radial-gradient(900px 420px at 90% 0,rgba(198,160,74,.16),transparent 60%),#050505;color:#fff}
+.card,.rev,.cols>div{background:#111;border-color:#3a301c;color:#f7f4ed}
+.card .body p,.card li,.cols p,.rev p,.faq p,.about .facts{color:#c5beaf}
+.card .pic{background:#080808}
+input,select,textarea{background:#111;color:#fff;border-color:#51452c}
+input::placeholder,textarea::placeholder{color:#aaa}
+footer{background:#030303;color:#bdb5a5;border-top:1px solid #3b301b}
+footer .soc a{color:#f0d58a}
+footer .soc a:hover{color:#fff}
+nav a:not(.btn)::after,.rule{background:linear-gradient(90deg,#8c6a25,#f0d58a,#a47a2b)}
+.btn{background:linear-gradient(115deg,#9c762b,#e4c36f,#a47a2b);border-color:#d7b65d;color:#090909;font-weight:700}
+.btn.ghost{background:transparent;color:#f0d58a;border-color:#c6a04a}
+.btn.ghost:hover{background:rgba(198,160,74,.14)}
+.ph{color:#f0d58a;background:rgba(198,160,74,.1);border-color:#c6a04a}
+.know p{color:#c5beaf}
+.review-panel{padding:clamp(28px,5vw,52px);border:1px solid #5b4821;background:linear-gradient(130deg,#17130a,#080808);max-width:720px}
+.review-panel .stars{color:#e3c16b;letter-spacing:2px;margin-bottom:12px}
+.review-panel p{color:#c5beaf;margin:12px 0 24px}
+.social-icons{display:flex;align-items:center;gap:12px}
+.social-icons a{width:42px;height:42px;border:1px solid #6b5528;border-radius:50%;display:grid;place-items:center;color:#e8cb7c;transition:.3s}
+.social-icons a:hover{background:#c6a04a;color:#080808;transform:translateY(-4px)}
+.social-icons svg{width:19px;height:19px;fill:currentColor}
+.band{background:#0e0c07;border-color:#44351a}
+.bt{color:#e5c675}
+@media(max-width:900px){nav{background:#080808;border-color:#3b301b}nav a:not(.btn){border-color:#302817}}
+@media(prefers-reduced-motion:reduce){.social-icons a{transition:none}}
+</style>
+</head>
+<body>
+<header id="top"><i id="pg"></i><div class="wrap bar">
+<a href="#home" aria-label="EPIK WRAPS home"><img data-img="logo" alt="EPIK WRAPS – Vehicle Wrapping Specialists" width="91" height="48"></a>
+<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#gallery">Gallery</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn book" href="#">Book now</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home" aria-label="EPIK WRAPS">
+<div id="slides"></div>
+<div class="wrap">
+<h1 class="hl" style="animation-delay:.4s">Wraps that make every car your own.</h1>
+<p class="hl" style="animation-delay:.7s">Premium vehicle wraps, paint protection and custom finishes in Cape Town. Make your vehicle unmistakably yours.</p>
+<div class="acts hl" style="animation-delay:1s"><a class="btn book" href="#">Book now</a><a class="btn ghost" href="#gallery">See our work</a></div>
+</div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="bt" id="bt"></div></div>
+<section class="about" id="about"><div class="wrap two">
+<div class="photo rv"><img data-img="g2" alt="EPIK WRAPS installer fitting a wrap"></div>
+<div class="rv" style="--d:.15s">
+<h2>About us</h2><div class="rule"></div>
+<p style="margin-top:24px">EPIK WRAPS is a Cape Town vehicle customisation studio focused on transforming and protecting vehicles with quality vinyl wrapping and paint protection solutions.</p>
+<p>From a subtle colour change to a bold new look, every project starts with your vision. We help you explore finishes, plan the look and choose an option that suits your vehicle.</p><p>Our focus is on careful preparation, considered detailing and a finish that turns heads.</p>
+<div class="facts"><span>36 Enterprise Way, Cape Town, 7441</span><span>+27 75 480 5402</span></div>
+</div></div></section>
+
+<section class="blk" id="services"><div class="wrap">
+<div class="head rv"><h2>Our services</h2><div class="rule"></div></div><div class="know rv"><div><h3>Vinyl wraps</h3><p>Adhesive vinyl film fitted over the paint to change a vehicle’s colour and finish, such as gloss, satin or matte. A wrap can cover the whole vehicle or only parts of it, like a roof, bonnet or stripes.</p></div><div><h3>Paint protection film (PPF)</h3><p>A clear, tough film fitted over the paint to guard against stone chips and scratches. It can cover just the front end or the full vehicle.</p></div></div>
+<div class="grid3">
+<article class="card lift rv"><div class="pic"><img data-img="b2" alt="Wrapped sports car"></div><div class="body"><h3>Full &amp; partial vinyl wraps</h3>
+<p>Refresh your vehicle with a colour, finish or design that reflects your style. Choose a full transformation or selected panels and accents.</p>
+<ul><li>Full vinyl wrap</li><li>Partial vinyl wrap</li></ul><a class="btn ghost book" href="#">Ask about vinyl</a></div></article>
+<article class="card lift rv" style="--d:.12s"><div class="pic"><img data-img="p1" alt="Vehicle paint protection film finish"></div><div class="body"><h3>Frontal &amp; full PPF wraps</h3>
+<p>Help protect your paintwork from everyday road wear with clear paint protection film. Ask us about coverage options for your vehicle.</p>
+<ul><li>Frontal PPF</li><li>Full PPF</li></ul><a class="btn ghost book" href="#">Ask about PPF</a></div></article>
+<article class="card lift rv" style="--d:.24s"><div class="pic"><img data-img="jt" alt="Vehicle wrap detail and finish"></div><div class="body"><h3>Freelance installation support</h3>
+<p>Need an experienced wrapping partner for a project? Get in touch to discuss freelance installation support and project requirements.</p>
+<ul><li>Project-based support</li><li>Installation collaboration</li></ul><a class="btn ghost book" href="#">Ask about freelancing</a></div></article>
+</div></div></section>
+
+<section class="alt" id="process"><div class="wrap"><div class="head rv"><h2>From idea to finish</h2><div class="rule"></div><p>A clear, personal process designed around your vehicle and the finish you want.</p></div><div class="cols"><div class="rv"><h3>01. Tell us your vision</h3><p>Share your vehicle details, inspiration photos and the look you have in mind.</p></div><div class="rv"><h3>02. Choose your finish</h3><p>Discuss colour, texture, coverage and protection options with our team.</p></div><div class="rv"><h3>03. Plan your booking</h3><p>We confirm project details, availability and the next steps before work begins.</p></div><div class="rv"><h3>04. Reveal your ride</h3><p>Collect your vehicle and follow the care guidance provided for your chosen film.</p></div></div></div></section>\n<section class="gal alt" id="gallery"><div class="wrap"><div class="head rv"><h2>Gallery</h2><div class="rule"></div><p>Our work. Tap any photo to open it.</p></div></div>
+<div class="track" id="track"></div><div class="track r2" id="track2"></div></section>
+
+<section class="blk" id="why"><div class="wrap">
+<div class="head rv"><h2>Why choose us</h2><div class="rule"></div></div>
+<div class="cols">
+<div class="rv"><h3>Vehicle wrapping specialists</h3><p>Wrapping is what we do, in Cape Town.</p></div>
+<div class="rv" style="--d:.1s"><h3>Quality-focused approach</h3><p>We take time to understand the project and focus on a clean, considered finish.</p></div>
+<div class="rv" style="--d:.2s"><h3>Your vision first</h3><p>We work with your preferred look, finish and coverage goals.</p></div>
+<div class="rv" style="--d:.3s"><h3>Direct communication</h3><p>Speak with us about your vehicle and receive guidance before booking.</p></div>
+</div></div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="head rv"><h2>What clients say</h2><div class="rule"></div><p><a class="btn ghost" href="https://share.google/RcPWBZpNLnVKYhyV7" target="_blank" rel="noopener">See our Google reviews</a></p></div>
+<div class="review-panel rv"><div class="stars">EPIK WRAPS ON GOOGLE</div><h3>See feedback from our customers</h3><p>Read the latest customer feedback and business information on our Google Business Profile.</p><a class="btn" href="https://share.google/RcPWBZpNLnVKYhyV7" target="_blank" rel="noopener">View Google profile</a></div></div></section>
+
+<section class="alt" id="faq"><div class="wrap two"><div class="head rv"><h2>Good to know</h2><div class="rule"></div><p>Quick answers before you get in touch.</p></div><div class="faq rv">
+<details><summary>How do I book?</summary><p>Tap Book now to message us on WhatsApp, or use the contact form. Tell us your vehicle and the wrap you want.</p></details>
+<details><summary>Do you do partial wraps?</summary><p>Yes. We offer full and partial vinyl wraps.</p></details>
+<details><summary>Do you offer PPF?</summary><p>Yes. We offer frontal and full PPF wraps.</p></details>
+<details><summary>How long does a wrap take?</summary><p>Turnaround depends on the vehicle, the areas being wrapped and the finish selected. Contact us with your vehicle details for an estimated schedule.</p></details>
+<details><summary>What are your opening hours?</summary><p>Please contact us directly to confirm current availability and arrange an appointment.</p></details>
+</div></div></section>
+<section class="blk" id="contact"><div class="wrap">
+<div class="head rv"><h2>Contact</h2><div class="rule"></div><p>Message us on WhatsApp for the fastest reply.</p></div>
+<div class="cgrid">
+<div class="cinfo rv">
+<div class="row"><small>Address</small><span>36 Enterprise Way, Cape Town, 7441, South Africa</span></div>
+<div class="row"><small>Phone / WhatsApp</small><a href="tel:+27754805402">+27 75 480 5402</a></div>
+<div class="row"><small>Email</small><a href="mailto:wrapping@epikwrap.com">wrapping@epikwrap.com</a></div>
+<div class="row"><small>Appointments</small><span>Contact us to confirm availability and arrange a booking.</span></div><div class="btns"><a class="btn book" href="#">WhatsApp us</a><a class="btn ghost" href="tel:+27754805402">Call now</a></div><div class="social-icons" aria-label="Social media">
+<a href="https://www.facebook.com/share/1ET5Dq665R/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"/></svg></a>
+<a href="https://www.instagram.com/daviekachikwanje?lqvp=bTZ1ZHU5bzJ0d3U3" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+</div>
+</div>
+<form class="rv" style="--d:.15s" id="form">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Phone number<input name="p" type="tel" autocomplete="tel"></label>
+<label>Service<select name="s"><option>Full or partial vinyl wrap</option><option>Frontal or full PPF wrap</option><option>Freelancing service</option><option>Other</option></select></label>
+<label>Vehicle and message<textarea name="m" rows="4" placeholder="Make, model, and what you’d like done"></textarea></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form></div>
+
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> EPIK WRAPS. Cape Town, South Africa.</span>
+<span class="soc"><div class="social-icons" aria-label="Social media">
+<a href="https://www.facebook.com/share/1ET5Dq665R/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"/></svg></a>
+<a href="https://www.instagram.com/daviekachikwanje?lqvp=bTZ1ZHU5bzJ0d3U3" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+</div></span></div></footer>
+
+<a class="wa book" href="#" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.200S21.800 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200l-1 1.200c-.2.200-.4.200-.7.100-1.900-.9-3.100-1.700-4.300-3.700-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.100.9 2.900.9 4 .8.600-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button></div>
+
+<script>
+const IMG={"o1": "img/o1.webp", "p1": "img/p1.webp", "p2": "img/p2.webp", "jt": "img/jt.webp", "b1": "img/b1.webp", "b2": "img/b2.webp", "b3": "img/b3.webp", "g1": "img/g1.webp", "g2": "img/g2.webp", "g3": "img/g3.webp", "r1": "img/r1.webp", "r2": "img/r2.webp", "r3": "img/r3.webp", "w1": "img/w1.webp", "w2": "img/w2.webp", "w3": "img/w3.webp", "logo": "img/logo.png"};
+const WA='27754805402',MSG='Hi EPIK WRAPS, I’d like to book a wrap. Can you share availability and pricing?';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t||MSG);
+document.querySelectorAll('[data-img]').forEach(i=>i.src=IMG[i.dataset.img]);
+document.querySelectorAll('.book').forEach(a=>{a.href=wa();a.target='_blank';a.rel='noopener'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+// hero slideshow
+const H=[['b1','50% 60%'],['b2','50% 55%'],['g1','50% 50%'],['g3','50% 55%']],sl=document.getElementById('slides');
+H.forEach(([k,p],i)=>{const d=document.createElement('div');d.className='slide'+(i?'':' on');d.innerHTML='<img alt="" style="object-position:'+p+'">';d.firstChild.src=IMG[k];sl.appendChild(d)});
+let hi=0;setInterval(()=>{const s=sl.children;s[hi].classList.remove('on');hi=(hi+1)%s.length;s[hi].classList.add('on')},6500);
+// gallery
+const G=['b1','r1','g1','w3','b2','o1','g3','r3','jt','b3','w1','p1','r2','g2','w2','p2'],tr=document.getElementById('track');
+const fill=(t,ord)=>{ord.forEach(i=>{const b=document.createElement('button');b.setAttribute('aria-label','Open photo '+(i+1));b.dataset.i=i;b.innerHTML='<img alt="EPIK WRAPS project photo '+(i+1)+'" loading="lazy" decoding="async">';b.firstChild.src=IMG[G[i]];t.appendChild(b)});[...t.children].forEach(b=>{const c=b.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;t.appendChild(c)})};
+const ix=G.map((_,i)=>i);fill(tr,ix);fill(document.getElementById('track2'),ix.slice(8).concat(ix.slice(0,8)));
+// lightbox
+const lb=document.getElementById('lb'),li=lb.querySelector('img');let cur=0;
+const show=n=>{cur=(n+G.length)%G.length;li.style.opacity=0;setTimeout(()=>{li.src=IMG[G[cur]];li.style.opacity=1},150)};
+document.getElementById('gallery').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;li.src=IMG[G[cur=+b.dataset.i]];lb.classList.add('on')});
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+lb.querySelector('.pv').onclick=()=>show(cur-1);lb.querySelector('.nx').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+// menu
+const hd=document.getElementById('top'),bg=hd.querySelector('.burger');
+bg.onclick=()=>bg.setAttribute('aria-expanded',hd.classList.toggle('open'));
+hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');bg.setAttribute('aria-expanded','false')}));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// form -> WhatsApp
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+const t='Hi EPIK WRAPS, my name is '+f.get('n')+'.\nService: '+f.get('s')+(f.get('p')?'\nPhone: '+f.get('p'):'')+(f.get('m')?'\n'+f.get('m'):'');
+window.open(wa(t),'_blank','noopener')});
+const bi=['Full & partial vinyl wraps','Frontal & full PPF wraps','Freelance installation support','Cape Town'];
+document.getElementById('bt').innerHTML=[0,1].map(()=>bi.map(x=>'<span>'+x.replace('&','&amp;')+'</span><span class="d">◆</span>').join('')).join('');
+const pg=document.getElementById('pg'),hw=document.querySelector('.hero .wrap');
+addEventListener('scroll',()=>{pg.style.width=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100+'%';if(scrollY<innerHeight){hw.style.transform='translateY('+scrollY*.2+'px)';hw.style.opacity=Math.max(0,1-scrollY/(innerHeight*.85))}},{passive:true});
+</script>
+</body>
+</html>
