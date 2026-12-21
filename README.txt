@@ -4,7 +4,7 @@ Upload the complete epik-wraps folder to your web host. Keep index.html beside t
 The website is a static HTML/CSS/JavaScript site and does not require a build step.
 
 Included:
-- Premium black and gold styling
+- Premium black, blue, red and purple styling based on the EPIK WRAPS logo
 - Responsive layout and animated hero/gallery/reveal effects
 - Vinyl wrapping, PPF and freelance installation information
 - Booking form that opens a prefilled WhatsApp message
